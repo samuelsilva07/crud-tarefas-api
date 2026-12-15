@@ -1,6 +1,6 @@
-# CRUD simples de Tarefas
+# 📓 CRUD simples de Tarefas
 
-Para iniciar meus estudos no **Spring Boot**, desenvolvi uma API REST simples para criar, listar, atualizar e excluir tarefas. O projeto persiste os dados em uma base H2 em memória e.
+Para iniciar meus estudos no **Spring Boot**, desenvolvi uma API REST simples para criar, listar, atualizar e excluir tarefas. Com este projeto, aprofundei meus estudos em **protocolo HTTP**, obtive experiência com o **ecossistema Java** e aprendi os conceitos básicos para o desenvolvimento de **aplicações back-end**.
 
 ## Tecnologias
 
